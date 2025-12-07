@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(1.jpg);
+    background-size: cover;
+    color: rgb(230, 230, 230);
+    cursor: default;
+}
+
+#border {
+    margin: 30px 80px;
+}
+
+#nevbar {
+    /* background-color: rgba(0, 0, 0, 0.516); */
+    text-align: center;
+    margin-top: 30px;
+}
+
+#heading {
+    color: rgb(226, 113, 0);
+    /* background-color: rgba(0, 0, 0, 0.418);   */
+    display: inline-block;
+    font-size: 19px;
+    font-weight: bolder;
+    float: left;
+    /* background-color: rgba(0, 0, 0, 0.3); */
+    padding: 5px 9px;
+    border-radius: 10px;
+}
+
+#nev-btn-box {
+    /* background-color: rgb(0, 187, 255); */
+    display: inline-block;
+    margin: auto;
+    margin-bottom: 0px;
+}
+
+#search {
+    /* background-color: red; */
+    display: inline-block;
+    float: right;
+    margin-top: 9px;
+}
+
+#empty {
+    clear: both;
+}
+
+.srch {
+    height: 33px;
+}
+
+#inp {
+    border-radius: 5px 0px 0 5px;
+    border: 1px solid rgb(226, 113, 0);
+    background-color: rgba(0, 0, 0, 0.4);
+    padding-left: 10px;
+    color: white;
+    width: 200px;
+}
+
+#inp:focus {
+    outline: none;
+    border: 1px solid rgb(226, 113, 0);
+}
+
+#btn {
+    height: 35px;
+    margin-left: -5px;
+    padding: 0 4px;
+    border-radius: 0 5px 5px 0;
+    border: 1px solid rgb(226, 113, 0);
+    padding: 0 10px;
+    background-color: rgb(226, 113, 0);
+    color: rgb(198, 198, 198);
+    font-weight: bold;
+    font-size: small;
+
+}
+
+.nev-btn {
+    display: inline-block;
+    margin: 0 30px;
+    margin-top: 11px;
+    font-size: 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 5px 9px;
+    border: none;
+    color: rgb(216, 216, 216);
+}
+
+#left-card {
+    /* background-color: rgba(0, 0, 0, 0.637); */
+    display: inline-block;
+    margin-top: 100px;
+    vertical-align: top;
+}
+
+.card-heading {
+    /* background-color: gray; */
+    margin: 0px 0;
+    font-size: 39px;
+}
+
+#card-heading-c {
+    /* background-color: rgb(188, 164, 164); */
+    font-size: 50px;
+    color: rgb(226, 113, 0);
+}
+
+#card-para {
+    /* background-color: rgb(188, 164, 164); */
+    margin-top: 15px;
+    font-size: 17px;
+    word-spacing: 2px;
+    line-height: 22px;
+}
+
+#join-btn {
+    background-color: rgb(226, 113, 0);
+    color: rgb(0, 56, 130);
+    border: 1px solid black;
+    margin-top: 25px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bolder;
+    margin-left: 10px;
+}
+
+#login-card {
+    background-color: rgba(0, 0, 0, 0.8);
+    display: inline-block;
+    float: right;
+    vertical-align: top;
+    margin-top: 100px;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.log-btn {
+    background-color: rgb(230, 230, 230);
+    color: rgb(226, 113, 0);
+    border: 1px solid black;
+    border-radius: 10px;
+    font-weight: 900;
+    font-size: 15px;
+    margin-bottom: 25px;
+    padding: 6px 40px;
+    width: 240px;
+}
+
+#login-c {
+    background-color: rgb(226, 113, 0);
+    color:rgb(0, 56, 130) ;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.log-inp {
+    background: rgba(0, 0, 0, 0.0);
+    border: none;
+    border-bottom: 2px solid rgb(226, 113, 0);
+    /* height: 30px; */
+    padding: 10px;
+    width: 230px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    color:  rgb(230, 230, 230);
+}
+
+.log-inp::placeholder {
+    color: rgb(181, 181, 181);
+}
+
+.log-inp:focus {
+    outline: none;
+}
+
+.sign {
+    font-size: 17px;
+}
+
+.in-p {
+    display: inline-block;
+}
+
+#sign-up {
+    color: rgb(193, 99, 5);
+    margin-bottom: 18px;
+}
+
+#sign-up:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+.logo {
+    width: 40px;
+    margin: 0px 4px;
+    margin-top: 15px;
+}
+
+#ggl {
+    width: 20px;
+    margin-bottom: 10px;
+}
